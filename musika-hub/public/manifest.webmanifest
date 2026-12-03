@@ -1,0 +1,9 @@
+{
+  "name": "Musika Hub",
+  "short_name": "Musika Hub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b7a35",
+  "icons": []
+}
